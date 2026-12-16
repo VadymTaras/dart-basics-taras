@@ -1,0 +1,14 @@
+Покриття тестами (dart test --coverage, потім coverage:format_coverage --lcov, лише каталог lib/)
+28 тестів, усі пройшли.
+
+Файл                         покрито/рядків
+lib/models/course.dart            7 / 9
+lib/models/person.dart            7 / 8
+lib/models/professor.dart         6 / 6
+lib/models/student.dart          39 / 41
+lib/models/university.dart       46 / 52
+lib/utils/calculator.dart        30 / 34
+lib/utils/csv_loader.dart        24 / 24
+lib/utils/data_processor.dart    35 / 53   (generateReport перевіряється запуском task4)
+lib/utils/text_analyzer.dart     23 / 23
+РАЗОМ                           217 / 250  = 86.8 %

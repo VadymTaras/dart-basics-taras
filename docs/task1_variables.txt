@@ -1,0 +1,39 @@
+=== Dart Variables & Types Demo ===
+
+-- Числа --
+int a = 17, double b = 4.5, num c = 21.5
+a ~/ 5 = 3, a % 5 = 2, a / 5 = 3.4
+Перетворення: "42" -> 42, 3.99.toInt() = 3, 7.toDouble() = 7.0
+round: 3, ceil: 3, floor: 2, toStringAsFixed(2): 3.14
+tryParse("abc") = null
+
+-- Рядки --
+Інтерполяція: Dart 3, довжина "Dart" = 4
+Багаторядковий
+рядок
+Екранування: Назва	з табуляцією, лапки 'так', слеш \
+trim: "Hello, Dart World", upper: HELLO, DART WORLD
+contains("Dart"): true, replaceAll: Hello, Dart Flutter
+split: [Hello, Dart World], substring(0,5): Hello
+raw-рядок: \n не екранується
+
+-- Логічні значення --
+isAdult = true, hasTicket = false
+&&: false, ||: true, !: false
+Тернарний оператор: дорослий
+Порівняння: 5 == 5.0 -> true, identical("a","a") -> true
+
+-- Колекції --
+List: [1, 3, 5, 8, 9], перший: 1, сума: 26
+Set (дублікати прибрано): {dart, flutter}
+Map: {один: 1, два: 2, три: 3}, ключі: [один, два, три], containsKey("два"): true
+Spread: [1, 3, 5, 8, 9, 4, 7]
+Collection if/for: [1, 9]
+
+-- Null safety --
+maybeName = null, довжина: null
+Після ??=: невідомо
+?? : значення за замовчуванням
+late: ініціалізовано пізніше
+required-параметр: Ім’я: Олена
+dynamic: можна й так (String)
