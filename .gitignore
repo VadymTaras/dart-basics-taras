@@ -1,0 +1,8 @@
+# Dart
+.dart_tool/
+.packages
+build/
+pubspec.lock
+coverage/
+# Результати запусків, які відтворюються командою
+output/
